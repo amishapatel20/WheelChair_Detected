@@ -23,20 +23,14 @@ At a bus stop, accessible boarding can require a ramp and staff attention. A dri
 
 The alert deliberately says **`RAMP_ASSISTANCE_MAY_BE_NEEDED`**, not “person stuck.” A person may simply be waiting, boarding slowly, or speaking with staff. Human staff decide what action to take.
 
-## Live demo in one minute
+<img width="800" height="600" alt="RampGuard Vision 09-08-2026 16_15_19" src="https://github.com/user-attachments/assets/6c660d32-a326-4674-b0db-278dece1be24" />
 
-1. Start the backend and dashboard (commands are in [Full control-center demonstration](#full-control-center-demonstration)).
-2. Start the webcam runner:
 
-   ```powershell
-   python -m rampguard.video_runner --model runs\best.pt --source 0 --display --api-url http://localhost:8000
-   ```
+<img width="800" height="600" alt="RampGuard Vision 09-08-2026 16_14_39" src="https://github.com/user-attachments/assets/242ea33f-c305-4470-be0e-3194676684a2" />
 
-3. The local camera window shows a **green wheelchair box**, confidence score, live count, and a **yellow ramp zone**.
-4. When a wheelchair remains mostly still in that yellow zone for 45 seconds, RampGuard creates a medium-severity assistance alert.
-5. The alert is stored by FastAPI and appears in the React control-center dashboard.
+<img width="800" height="600" alt="RampGuard Vision 09-08-2026 16_15_33" src="https://github.com/user-attachments/assets/6a589dfb-1c97-4eeb-908c-003c36ea6b25" />
 
-> **Demo note:** use a wheelchair image/video or an actual wheelchair in the camera view. The model is not expected to detect a person without a wheelchair.
+
 
 ## System flow
 
