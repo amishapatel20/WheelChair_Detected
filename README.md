@@ -9,7 +9,11 @@
 
 
 | --- | --- |
-| Problem addressed | A wheelchair user may need boarding assistance while the driver or conductor cannot clearly see the ramp area, particularly in a busy boarding situation. |
+
+| Problem addressed |
+
+A wheelchair user may need boarding assistance while the driver or conductor cannot clearly see the ramp area, particularly in a busy boarding situation. |
+
 | AI capability | Custom single-class YOLO11n wheelchair detector, evaluated on a held-out test split. |
 | Verified test result | **96.72% precision**, **97.08% recall**, **98.75% mAP@50**, evaluated on 1,000 held-out images. |
 | Decision logic | A wheelchair must be substantially inside the configured ramp zone and show low movement for 45 seconds before an alert is raised. |
