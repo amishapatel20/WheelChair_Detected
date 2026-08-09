@@ -2,8 +2,11 @@
 
 > **AI-assisted bus-ramp accessibility monitoring.** RampGuard Vision detects wheelchairs from a local camera, tracks their movement inside a configured boarding-ramp zone, and alerts bus staff when prolonged low movement means **assistance may be needed**.
 
-<img width="1920" height="1020" alt="localhost_5173 - Google Chrome 09-08-2026 16_10_46" src="https://github.com/user-attachments/assets/232e6599-c1c3-489c-b347-11b7392a9ae0" />
 <img width="1920" height="1020" alt="localhost_5173 - Google Chrome 09-08-2026 16_10_35" src="https://github.com/user-attachments/assets/ca79c4e3-a3d2-4af8-94c5-bec08f4a3236" />
+
+
+<img width="1920" height="1020" alt="localhost_5173 - Google Chrome 09-08-2026 16_10_46" src="https://github.com/user-attachments/assets/232e6599-c1c3-489c-b347-11b7392a9ae0" />
+
 
 | --- | --- |
 | Problem addressed | A wheelchair user may need boarding assistance while the driver or conductor cannot clearly see the ramp area, particularly in a busy boarding situation. |
