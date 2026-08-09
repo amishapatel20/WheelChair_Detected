@@ -1,0 +1,16 @@
+{
+  "shelter_id": "SHELTER-DEMO-001",
+  "camera_id": "RAMP-CAMERA-01",
+  "ramp_zone": {
+    "x_min": 0.25,
+    "y_min": 0.35,
+    "x_max": 0.75,
+    "y_max": 0.95
+  },
+  "dwell_threshold_seconds": 45,
+  "minimum_zone_overlap": 0.5,
+  "maximum_motion_pixels": 18,
+  "detector_confidence_threshold": 0.45,
+  "alert_log_path": "rampguard/data/events.jsonl"
+}
+

@@ -1,0 +1,2 @@
+"""RampGuard Vision software module."""
+
