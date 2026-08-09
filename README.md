@@ -28,7 +28,6 @@ The alert deliberately says **`RAMP_ASSISTANCE_MAY_BE_NEEDED`**, not “person s
 
 <img width="800" height="600" alt="RampGuard Vision 09-08-2026 16_14_39" src="https://github.com/user-attachments/assets/242ea33f-c305-4470-be0e-3194676684a2" />
 
-<img width="800" height="600" alt="RampGuard Vision 09-08-2026 16_15_33" src="https://github.com/user-attachments/assets/6a589dfb-1c97-4eeb-908c-003c36ea6b25" />
 
 
 
