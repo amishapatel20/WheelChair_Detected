@@ -8,18 +8,15 @@
 <img width="1920" height="1020" alt="localhost_5173 - Google Chrome 09-08-2026 16_10_46" src="https://github.com/user-attachments/assets/232e6599-c1c3-489c-b347-11b7392a9ae0" />
 
 
-| --- | --- |
-
-| Problem addressed |
-
-A wheelchair user may need boarding assistance while the driver or conductor cannot clearly see the ramp area, particularly in a busy boarding situation. |
-
-| AI capability | Custom single-class YOLO11n wheelchair detector, evaluated on a held-out test split. |
-| Verified test result | **96.72% precision**, **97.08% recall**, **98.75% mAP@50**, evaluated on 1,000 held-out images. |
-| Decision logic | A wheelchair must be substantially inside the configured ramp zone and show low movement for 45 seconds before an alert is raised. |
-| Complete software flow | Local webcam/video -> YOLO detection -> tracking -> ramp rule -> FastAPI -> database/alert policy -> live React dashboard. |
-| Privacy approach | Raw webcam frames remain on the local machine; the dashboard receives event metadata only. |
-| Human role | The system supports drivers, conductors, and operators. It never automatically declares that a person is stuck or replaces human judgment. |
+| **Aspect** | **Implementation / Result** |
+|---|---|
+| **Problem addressed** | Helps identify potential wheelchair boarding-assistance situations when the ramp area is difficult for a driver or conductor to monitor, especially during busy boarding. |
+| **AI capability** | Custom **YOLO11n single-class wheelchair detector**, evaluated on a held-out test split. |
+| **Verified test result** | **96.72% Precision**, **97.08% Recall**, and **98.75% mAP@50** on **1,000 held-out images**. |
+| **Decision logic** | An alert is triggered only when the detected wheelchair is substantially within the configured ramp zone and exhibits low movement for **45 seconds**. |
+| **End-to-end pipeline** | **Local webcam/video → YOLO detection → tracking → ramp-zone rule engine → FastAPI → database/alert policy → React dashboard** |
+| **Privacy approach** | Raw webcam frames remain on the local machine. The dashboard receives **event metadata rather than continuous video frames**. |
+| **Human role** | Designed as a **decision-support system** for drivers, conductors, and operators. It does not automatically determine that a person is stuck or replace human judgment. |
 
 ## The problem and the solution
 
